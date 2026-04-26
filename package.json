@@ -9,7 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@castlabs/prestoplay": "^6.29.0",
+    "@castlabs/prestoplay": "^6.32.0",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
